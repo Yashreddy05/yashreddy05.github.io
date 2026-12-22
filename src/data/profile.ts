@@ -38,19 +38,19 @@ export const profile = {
     'GenAI Engineer specializing in Agentic AI and RAG systems, with hands-on production experience across LangChain, LangGraph, and LLM-integrated backends (FastAPI + Gemini).',
   bioBullets: [
     {
-      prefix: 'Hi, I am a ',
+      prefix: '',
       highlight: 'GenAI & Agentic AI Engineer',
-      suffix: ', shipping practical AI applications and building FastAPI + Gemini backends for real-world clients.',
+      suffix: ' building production LLM applications, intelligent backends (FastAPI + Gemini), and scalable AI workflows.',
     },
     {
-      prefix: 'Experienced in building ',
-      highlight: 'RAG systems, tool-calling agents',
-      suffix: ', and orchestrating multi-step workflows with LangChain & LangGraph.',
+      prefix: 'Hands-on with ',
+      highlight: 'RAG pipelines, tool-calling agents',
+      suffix: ', and multi-step orchestration using LangChain, LangGraph, and Gemini Vision.',
     },
     {
-      prefix: 'Focused on ',
-      highlight: 'NL2SQL systems, Gemini Vision agents',
-      suffix: ', and end-to-end document-parsing & automation pipelines.',
+      prefix: 'Dedicated to ',
+      highlight: 'end-to-end AI engineering',
+      suffix: ' — owning problems from architecture and retrieval design to reliable deployment.',
     },
   ],
 };

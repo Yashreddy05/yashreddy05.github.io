@@ -1,0 +1,203 @@
+.page-container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px 18px 16px;
+}
+
+.page-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: color 0.2s ease;
+}
+
+.page-back-link:hover {
+  color: #fff;
+}
+
+.page-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  margin-bottom: 22px;
+  line-height: 1.55;
+}
+
+.projects-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.project-detail-card {
+  border: 1.5px dashed var(--border-default);
+  background: transparent;
+  overflow: hidden;
+  transition: border-color 0.25s ease;
+}
+
+.project-detail-card:hover {
+  border-color: var(--border-hover);
+}
+
+.project-detail-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #141719;
+  overflow: hidden;
+}
+
+.project-detail-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-detail-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-detail-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.project-detail-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-detail-highlights {
+  list-style: disc;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.more-on-github {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1.5px dashed #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.resume-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.resume-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.resume-pdf-frame-wrap {
+  width: 100%;
+  height: 680px;
+  border: 1.5px dashed var(--border-default);
+  background: #141719;
+  overflow: hidden;
+}
+
+.resume-pdf-frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.resume-info-card {
+  border: 1.5px dashed var(--border-default);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.resume-info-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.resume-info-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.resume-info-sub {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.resume-info-meta {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-faint);
+  text-align: right;
+}
+
+.resume-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.resume-skill-group {
+  border: 1.5px dashed #333;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resume-skill-title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #e5e5e5;
+}
+
+@media (max-width: 700px) {
+  .page-container {
+    padding: 18px 20px 12px;
+  }
+  .resume-pdf-frame-wrap {
+    height: 480px;
+  }
+  .resume-skills-grid {
+    grid-template-columns: 1fr;
+  }
+  .resume-info-meta {
+    text-align: left;
+  }
+}

@@ -1,0 +1,243 @@
+.experience-section {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 18px;
+}
+
+.exp-timeline-container {
+  position: relative;
+  border: 1.5px dashed var(--border-default);
+  padding: 8px 0;
+  transition: border-color 0.25s ease;
+}
+
+.exp-timeline-container:hover {
+  border-color: var(--border-hover);
+}
+
+.exp-timeline-line {
+  position: absolute;
+  left: 26px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #4a4a4a 0px,
+    #4a4a4a 6px,
+    transparent 6px,
+    transparent 10px
+  );
+}
+
+.exp-timeline-item {
+  position: relative;
+  display: flex;
+  padding: 10px 16px 10px 46px;
+}
+
+.exp-timeline-dot {
+  position: absolute;
+  left: 27px;
+  top: 28px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  border: 2px solid var(--bg-primary);
+  z-index: 2;
+}
+
+.exp-timeline-dot.active {
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px rgba(2, 255, 103, 0.55);
+}
+
+.exp-timeline-dot.past {
+  background: #ff4d4d;
+  box-shadow: 0 0 8px rgba(255, 77, 77, 0.45);
+}
+
+.exp-card {
+  width: 100%;
+  background: transparent;
+}
+
+.exp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  padding: 4px 0;
+  user-select: none;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  font-family: var(--font-ui);
+}
+
+.exp-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.exp-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 7px;
+  background: #151515;
+  border: 1px solid #2e2f33;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #e5e5e5;
+  flex-shrink: 0;
+}
+
+.exp-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.exp-company-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.exp-company-name {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.exp-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  padding: 1px 7px;
+  border-radius: 4px;
+  color: var(--text-secondary);
+}
+
+.exp-status-badge.active {
+  background: #091d11;
+  color: #86efac;
+}
+
+.exp-status-badge.past {
+  background: #1d0909;
+  color: #fca5a5;
+}
+
+.exp-role-text {
+  font-size: 0.84rem;
+  color: var(--accent-green);
+  font-weight: 500;
+}
+
+.exp-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.exp-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.exp-location {
+  color: var(--text-faint);
+  font-size: 0.68rem;
+}
+
+.exp-chevron {
+  color: var(--text-dim);
+  transition: transform 0.25s ease, color 0.2s ease;
+}
+
+.exp-header:hover .exp-chevron {
+  color: #ccc;
+}
+
+.exp-chevron.open {
+  transform: rotate(180deg);
+}
+
+.exp-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.exp-details.expanded {
+  grid-template-rows: 1fr;
+}
+
+.exp-bullets-wrap {
+  overflow: hidden;
+}
+
+.exp-bullets {
+  margin: 8px 0 4px 52px;
+  padding-left: 16px;
+  list-style: disc;
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+@media (max-width: 700px) {
+  .experience-section {
+    padding: 0 20px;
+  }
+  .exp-timeline-line {
+    left: 20px;
+  }
+  .exp-timeline-dot {
+    left: 21px;
+  }
+  .exp-timeline-item {
+    padding: 10px 14px 10px 36px;
+  }
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .exp-header-right {
+    width: 100%;
+    justify-content: space-between;
+    padding-left: 52px;
+  }
+  .exp-meta {
+    align-items: flex-start;
+  }
+  .exp-bullets {
+    margin-left: 0;
+  }
+}

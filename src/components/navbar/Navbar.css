@@ -1,0 +1,131 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 14px 0;
+  font-family: var(--font-ui);
+  background: rgba(11, 13, 14, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar-link {
+  position: relative;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-radius: 4px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: #fff;
+}
+
+.navbar-link-active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.navbar-right-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-search-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-family: var(--font-ui);
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid #2e2f33;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navbar-search-btn:hover {
+  color: #fff;
+  border-color: #555;
+  background: var(--bg-surface-elevated);
+}
+
+.navbar-kbd {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1px 5px;
+  border-radius: 3px;
+  color: var(--text-faint);
+}
+
+.navbar-star {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  font-family: var(--font-ui);
+  color: var(--text-secondary);
+  background: var(--bg-surface-elevated);
+  border: 1px solid #2a2b2e;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.navbar-star:hover {
+  color: #fff;
+  background: #2a2b2c;
+  border-color: #444;
+}
+
+.navbar-star svg {
+  color: var(--accent-amber);
+}
+
+@media (max-width: 700px) {
+  .navbar-inner {
+    padding: 0 20px;
+  }
+  .navbar-links {
+    gap: 2px;
+  }
+  .navbar-link {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+  .navbar-search-btn .navbar-search-label,
+  .navbar-kbd,
+  .navbar-star span {
+    display: none;
+  }
+  .navbar-star {
+    padding: 6px 8px;
+  }
+}

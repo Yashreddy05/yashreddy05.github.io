@@ -32,7 +32,7 @@ export const profile = {
   email: 'yashwanthreddyjakka05@gmail.com',
   github: 'https://github.com/Yashreddy05',
   linkedin: 'https://www.linkedin.com/in/yashwanth-reddyy05/',
-  avatar: '/images/profile/avatar.png',
+  avatar: '/images/profile/avatar.png?v=2',
   resumeUrl: '/resume.pdf',
   summary:
     'GenAI Engineer specializing in Agentic AI and RAG systems, with hands-on production experience across LangChain, LangGraph, and LLM-integrated backends (FastAPI + Gemini).',

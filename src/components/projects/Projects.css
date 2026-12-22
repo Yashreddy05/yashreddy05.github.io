@@ -6,6 +6,8 @@
 }
 
 .project-card {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: row;
   gap: 22px;
@@ -14,11 +16,38 @@
   color: #fff;
   background: transparent;
   border: 1.5px dashed var(--border-default);
-  transition: border-color 0.25s ease;
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(2, 255, 103, 0.085),
+    rgba(255, 255, 255, 0.03) 40%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.project-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .project-card:hover {
-  border-color: var(--border-hover);
+  border-color: rgba(74, 222, 128, 0.55);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px -12px rgba(2, 255, 103, 0.14);
+}
+
+.project-card:hover::before {
+  opacity: 1;
 }
 
 .project-banner {
@@ -36,13 +65,13 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: grayscale(0.85);
-  transition: filter 0.35s ease, transform 0.35s ease;
+  filter: grayscale(1) brightness(0.9);
+  transition: filter 0.4s ease, transform 0.4s ease;
 }
 
 .project-card:hover .project-banner img {
-  filter: grayscale(0);
-  transform: scale(1.03);
+  filter: grayscale(0) saturate(1.15) brightness(1.03);
+  transform: scale(1.04);
 }
 
 .project-badge {
@@ -58,6 +87,13 @@
   padding: 2px 7px;
   border-radius: 4px;
   backdrop-filter: blur(6px);
+  transition: border-color 0.3s ease, color 0.3s ease, background 0.3s ease;
+}
+
+.project-card:hover .project-badge {
+  border-color: rgba(74, 222, 128, 0.45);
+  color: #86efac;
+  background: rgba(9, 29, 17, 0.88);
 }
 
 .project-details {
@@ -79,6 +115,11 @@
   font-size: 1.08rem;
   font-weight: 600;
   color: #fff;
+  transition: color 0.25s ease;
+}
+
+.project-card:hover .project-name {
+  color: #86efac;
 }
 
 .project-github-link {
@@ -93,20 +134,30 @@
   font-size: 0.75rem;
   font-weight: 500;
   border: 1px solid #333;
-  transition: all 0.2s ease;
+  transition: all 0.25s ease;
   flex-shrink: 0;
 }
 
+.project-card:hover .project-github-link {
+  border-color: #4a4a4a;
+}
+
 .project-github-link:hover {
-  background: #252729;
-  border-color: #666;
-  color: #fff;
+  background: #091d11;
+  border-color: rgba(74, 222, 128, 0.6) !important;
+  color: #86efac;
+  transform: translateY(-1px);
 }
 
 .project-desc {
   font-size: 0.84rem;
   color: var(--text-secondary);
   line-height: 1.55;
+  transition: color 0.25s ease;
+}
+
+.project-card:hover .project-desc {
+  color: #d4d4d4;
 }
 
 .project-tech {
@@ -125,6 +176,13 @@
   padding: 2px 8px;
   border-radius: 3px;
   border: 1px solid #2b2d30;
+  transition: border-color 0.25s ease, background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.project-card:hover .project-tech-pill {
+  border-color: rgba(74, 222, 128, 0.22);
+  background: #1f2421;
+  color: #e5e5e5;
 }
 
 .view-all-row {
@@ -148,7 +206,8 @@
 }
 
 .view-all-btn:hover {
-  border-color: var(--border-hover);
+  border-color: rgba(74, 222, 128, 0.55);
+  color: #86efac;
 }
 
 .view-all-btn:hover .arrow-icon {

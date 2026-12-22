@@ -34,14 +34,42 @@
 }
 
 .project-detail-card {
+  position: relative;
   border: 1.5px dashed var(--border-default);
   background: transparent;
   overflow: hidden;
-  transition: border-color 0.25s ease;
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-detail-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    460px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(2, 255, 103, 0.085),
+    rgba(255, 255, 255, 0.03) 40%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.project-detail-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .project-detail-card:hover {
-  border-color: var(--border-hover);
+  border-color: rgba(74, 222, 128, 0.55);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px -12px rgba(2, 255, 103, 0.14);
+}
+
+.project-detail-card:hover::before {
+  opacity: 1;
 }
 
 .project-detail-banner {
@@ -57,6 +85,17 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: grayscale(1) brightness(0.92);
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.project-detail-card:hover .project-detail-banner img {
+  filter: grayscale(0) saturate(1.15) brightness(1.03);
+  transform: scale(1.03);
+}
+
+.project-detail-card:hover .project-detail-title {
+  color: #86efac;
 }
 
 .project-detail-body {

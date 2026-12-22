@@ -8,6 +8,12 @@ import { profile } from '../data/profile';
 import './Pages.css';
 
 export const ProjectsLayout: React.FC = () => {
+  const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+    e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`);
+  };
+
   return (
     <div className="home-container">
       <main className="page-container">
@@ -23,7 +29,11 @@ export const ProjectsLayout: React.FC = () => {
 
         <div className="projects-detail-list">
           {projects.map((project) => (
-            <article key={project.id} className="project-detail-card">
+            <article
+              key={project.id}
+              className="project-detail-card"
+              onMouseMove={handleMouseMove}
+            >
               <div className="project-detail-banner">
                 <img src={project.banner} alt={project.title} />
                 <span className="project-badge">{project.badge}</span>

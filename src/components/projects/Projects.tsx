@@ -6,12 +6,22 @@ import { projects } from '../../data/projects';
 import './Projects.css';
 
 export const Projects: React.FC = () => {
+  const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+    e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`);
+  };
+
   return (
     <section className="project-section" id="projects">
       <SectionTitle>Featured Projects</SectionTitle>
 
       {projects.map((project) => (
-        <article key={project.id} className="project-card">
+        <article
+          key={project.id}
+          className="project-card"
+          onMouseMove={handleMouseMove}
+        >
           <div className="project-banner">
             <img src={project.banner} alt={project.title} loading="lazy" />
             <span className="project-badge">{project.badge}</span>

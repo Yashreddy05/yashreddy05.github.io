@@ -34,7 +34,9 @@ export const Experience: React.FC = () => {
                   id={`exp-toggle-${exp.id}`}
                 >
                   <div className="exp-header-left">
-                    <div className="exp-logo">{exp.logoText}</div>
+                    <div className="exp-logo">
+                      <img src={exp.logo} alt={exp.company} className="exp-logo-img" />
+                    </div>
                     <div className="exp-info">
                       <div className="exp-company-row">
                         <span className="exp-company-name">{exp.company}</span>

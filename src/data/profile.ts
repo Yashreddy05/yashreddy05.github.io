@@ -5,6 +5,7 @@ export interface ExperienceItem {
   period: string;
   location: string;
   status: 'active' | 'past';
+  logo: string;
   logoText: string;
   bullets: string[];
 }
@@ -37,19 +38,19 @@ export const profile = {
     'GenAI Engineer specializing in Agentic AI and RAG systems, with hands-on production experience across LangChain, LangGraph, and LLM-integrated backends (FastAPI + Gemini).',
   bioBullets: [
     {
-      prefix: 'Specializing in ',
-      highlight: 'Agentic AI & RAG systems',
-      suffix: ' — building production LLM workflows with LangChain, LangGraph, and FastAPI + Gemini.',
+      prefix: 'Hi, I am a ',
+      highlight: 'GenAI & Agentic AI Engineer',
+      suffix: ', shipping practical AI applications and building FastAPI + Gemini backends for real-world clients.',
     },
     {
-      prefix: 'Shipped live AI features for a ',
-      highlight: 'Canada-based client',
-      suffix: ' including cost-estimation engines, vision tagging agents, and agentic support chatbots.',
+      prefix: 'Experienced in building ',
+      highlight: 'RAG systems, tool-calling agents',
+      suffix: ', and orchestrating multi-step workflows with LangChain & LangGraph.',
     },
     {
-      prefix: 'Independently engineered end-to-end systems like ',
-      highlight: 'Clinic NL2SQL',
-      suffix: ' and bulk resume extraction pipelines — owning architecture to deployment.',
+      prefix: 'Focused on ',
+      highlight: 'NL2SQL systems, Gemini Vision agents',
+      suffix: ', and end-to-end document-parsing & automation pipelines.',
     },
   ],
 };
@@ -62,6 +63,7 @@ export const experiences: ExperienceItem[] = [
     period: '05/2026 – Present',
     location: 'Hyderabad, India (Remote)',
     status: 'active',
+    logo: '/images/experience/qit.png',
     logoText: 'QI',
     bullets: [
       'Built RAG Based Estimates service: cost-estimation engine combining rule-based pricing with Gemini reasoning for cost ranges, material/labor breakdowns, and timelines.',
@@ -79,6 +81,7 @@ export const experiences: ExperienceItem[] = [
     period: '11/2025 – 02/2026',
     location: 'Hyderabad, India',
     status: 'past',
+    logo: '/images/experience/innomatics.png',
     logoText: 'IR',
     bullets: [
       'Built AI agent workflows with LangGraph using cyclic graphs for multi-step reasoning and basic self-correction.',

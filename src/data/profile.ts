@@ -40,12 +40,12 @@ export const profile = {
     {
       prefix: '',
       highlight: 'GenAI & Agentic AI Engineer',
-      suffix: ' building production LLM applications, intelligent backends (FastAPI + Gemini), and scalable AI workflows.',
+      suffix: ' building production LLM applications, FastAPI backends, and scalable AI workflows.',
     },
     {
       prefix: 'Hands-on with ',
       highlight: 'RAG pipelines, tool-calling agents',
-      suffix: ', and multi-step orchestration using LangChain, LangGraph, and Gemini Vision.',
+      suffix: ', and multi-step orchestration using LangChain, LangGraph, and multimodal vision models.',
     },
     {
       prefix: 'Dedicated to ',
